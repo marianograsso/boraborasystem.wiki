@@ -1,6 +1,9 @@
 Entrega 1
 
-[Entrevista 1 (00E1)](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%201/Entrevista%201.doc)
-[Entrevista 2 (00E2)](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%201/Entrevista%202.doc)
-[Entrevista 3 (00E3)](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%201/Entrevista%203.doc)
+[Entrevista 1 (00E1)](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%201/Entrevista%201.doc)  
+
+[Entrevista 2 (00E2)](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%201/Entrevista%202.doc)  
+
+[Entrevista 3 (00E3)](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%201/Entrevista%203.doc)  
+
 [SRS](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%201/SRS%20entrega%201.doc)
