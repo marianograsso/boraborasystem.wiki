@@ -6,4 +6,9 @@ Entrega 1
 
 [Entrevista 3 (00E3)](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%201/Entrevista%203.doc)  
 
-[SRS (SRS830)](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%201/SRS%20entrega%201.doc)
+[SRS (SRS830)](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%201/SRS%20entrega%201.doc) 
+
+Entrega 2 
+ 
+
+[DER](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%202/Modelo%20Conceptual.pdf)
