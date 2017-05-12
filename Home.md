@@ -11,4 +11,12 @@ Entrega 1
 Entrega 2 
  
 
-[DER](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%202/Modelo%20Conceptual.pdf)
+[DER](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%202/Modelo%20Conceptual.pdf) 
+ 
+Entrega 3 
+
+ [PGP](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%203/PGP.docx) 
+
+ [Riesgos](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%203/Riesgos.docx)
+
+
