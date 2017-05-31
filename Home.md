@@ -1,3 +1,13 @@
+DEMO 1:
+
+Scrum Master: Porto Juan Francisco
+
+Funcionalidades a mostrar: se llevarán a cabo demostraciones sobre cómo registrar un usuario, iniciar y cerrar sesión, comprar créditos, y publicar una gauchada. Además se mostrará cómo se ve la información durante el recorrido del sitio.
+
+
+
+-------------------------
+
 Entrega 1
 
 [Entrevista 1 (00E1)](https://github.com/marianograsso/boraborasystem/blob/master/Documentacion/Entrega%201/Entrevista%201.doc)  
