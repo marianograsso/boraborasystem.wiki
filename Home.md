@@ -14,7 +14,9 @@ Daily Meeting 11/06/2017: Comenzamos historias de ver los perfiles y publicar co
 
 Daily Meeting 14/06/2017: Solucionamos y completamos las historias de ver los perfiles. 
 
-Daily Meeting 20/06/2017: Iniciamos y terminamos la historia de editar perfiles y que la información quede consistente durante la misma sesión al ver el perfil propio. 
+Daily Meeting 20/06/2017: Iniciamos y terminamos la historia de editar perfiles y que la información quede consistente durante la misma sesión al ver el perfil propio.
+
+Daily Meeting 23/06/2017: Comenzamos a diagramar la historia de ofertar en gauchada y posteriormente que sea aceptada y calificada.
 
 ------------------------- 
 
