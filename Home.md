@@ -8,10 +8,13 @@ Funcionalidades a mostrar: se llevarán a cabo demostraciones sobre cómo regist
 
 -------------------------
 
-Daily Meeting 04/06/2017: Nos reunimos a investigar sobre posibles soluciones a la historia rechazada en la demo 1, estudiando sobre cómo podemos subir una imagen al servidor para mostrarla en las gauchadas. También se plantearon posibles soluciones a las próximas historias.
-Daily Meeting 11/06/2017: Comenzamos historias de ver los perfiles y publicar comentarios. Nuestro mayor problema es la ejecución de un controlador que es automática y nos impide mantener la información en la vista.
-Daily Meeting 14/06/2017: Solucionamos y completamos las historias de ver los perfiles.
-Daily Meeting 20/06/2017: Iniciamos y terminamos la historia de editar perfiles y que la información quede consistente durante la misma sesión al ver el perfil propio.
+Daily Meeting 04/06/2017: Nos reunimos a investigar sobre posibles soluciones a la historia rechazada en la demo 1, estudiando sobre cómo podemos subir una imagen al servidor para mostrarla en las gauchadas. También se plantearon posibles soluciones a las próximas historias. 
+
+Daily Meeting 11/06/2017: Comenzamos historias de ver los perfiles y publicar comentarios. Nuestro mayor problema es la ejecución de un controlador que es automática y nos impide mantener la información en la vista. 
+
+Daily Meeting 14/06/2017: Solucionamos y completamos las historias de ver los perfiles. 
+
+Daily Meeting 20/06/2017: Iniciamos y terminamos la historia de editar perfiles y que la información quede consistente durante la misma sesión al ver el perfil propio. 
 
 ------------------------- 
 
