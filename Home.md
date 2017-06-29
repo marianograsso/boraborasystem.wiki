@@ -18,6 +18,10 @@ Daily Meeting 20/06/2017: Iniciamos y terminamos la historia de editar perfiles 
 
 Daily Meeting 23/06/2017: Comenzamos a diagramar la historia de ofertar en gauchada y posteriormente que sea aceptada y calificada.
 
+Daily Meeting 26/06/2017: Terminamos el alta de oferta y de comentarios, así como la lógica de quién comenta. Falta lógica de alta de ofertas y de respuestas a comentarios.
+
+Daily Meeting 28/06/2017: Se completó la historia de responder comentarios y se iniciaron las de editar y borrar gauchada. El borrado ya pudo ser realizado, aunque falta la lógica de no borrar si tiene ofertas.
+
 ------------------------- 
 
 Entrega 1
