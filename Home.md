@@ -20,8 +20,15 @@ Daily Meeting 23/06/2017: Comenzamos a diagramar la historia de ofertar en gauch
 
 Daily Meeting 26/06/2017: Terminamos el alta de oferta y de comentarios, así como la lógica de quién comenta. Falta lógica de alta de ofertas y de respuestas a comentarios.
 
-Daily Meeting 28/06/2017: Se completó la historia de responder comentarios y se iniciaron las de editar y borrar gauchada. El borrado ya pudo ser realizado, aunque falta la lógica de no borrar si tiene ofertas.
+Daily Meeting 28/06/2017: Se completó la historia de responder comentarios y se iniciaron las de editar y borrar gauchada. El borrado ya pudo ser realizado, aunque falta la lógica de no borrar si tiene ofertas. 
 
+Daily Meeting 29/06/2017: Finalizadas las historias de editar y borrar gauchada por completo e implementada la lógica de alta de ofertas.
+
+DEMO 2:
+
+Scrum Master: Grasso Mariano
+
+Funcionalidades a mostrar: se llevarán a cabo demostraciones sobre cómo ver y editar perfil, filtrar las gauchadas, comentar y ofrecerse en una gauchada, responder a los comentarios de la gauchada, borrar y editar una gauchada, y aceptar y calificar las ofertas.
 ------------------------- 
 
 Entrega 1
