@@ -1,4 +1,4 @@
-DEMO 1:
+## DEMO 1:
 
 Scrum Master: Porto Juan Francisco
 
@@ -24,7 +24,7 @@ Daily Meeting 28/06/2017: Se completó la historia de responder comentarios y se
 
 Daily Meeting 29/06/2017: Finalizadas las historias de editar y borrar gauchada por completo e implementada la lógica de alta de ofertas.
 
-DEMO 2:
+## DEMO 2:
 
 Scrum Master: Grasso Mariano
 
