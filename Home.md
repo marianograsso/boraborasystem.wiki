@@ -28,7 +28,8 @@ DEMO 2:
 
 Scrum Master: Grasso Mariano
 
-Funcionalidades a mostrar: se llevarán a cabo demostraciones sobre cómo ver y editar perfil, filtrar las gauchadas, comentar y ofrecerse en una gauchada, responder a los comentarios de la gauchada, borrar y editar una gauchada, y aceptar y calificar las ofertas.
+Funcionalidades a mostrar: se llevarán a cabo demostraciones sobre cómo ver y editar perfil, filtrar las gauchadas, comentar y ofrecerse en una gauchada, responder a los comentarios de la gauchada, borrar y editar una gauchada, y aceptar y calificar las ofertas. 
+
 ------------------------- 
 
 Entrega 1
