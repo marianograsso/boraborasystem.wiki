@@ -31,6 +31,8 @@ Scrum Master: Grasso Mariano
 Funcionalidades a mostrar: se llevarán a cabo demostraciones sobre cómo ver y editar perfil, filtrar las gauchadas, comentar y ofrecerse en una gauchada, responder a los comentarios de la gauchada, borrar y editar una gauchada, y aceptar y calificar las ofertas. 
 
 ------------------------- 
+ 
+Daily Meeting 09/07/2017: Corregimos un bug de la historia "Editar Perfil" con respecto al cambio de mail. Terminados los tres tipos de calificación de oferta. Falta inhabilitar la calificación una vez que ya fue hecha, a ver en historia "Ver Gauchadas en Perfil".
 
 Entrega 1
 
