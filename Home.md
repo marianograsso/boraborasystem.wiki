@@ -32,6 +32,10 @@ Funcionalidades a mostrar: se llevarán a cabo demostraciones sobre cómo ver y 
 
 ------------------------- 
  
-Daily Meeting 09/07/2017: Corregimos un bug de la historia "Editar Perfil" con respecto al cambio de mail. Terminados los tres tipos de calificación de oferta. Falta inhabilitar la calificación una vez que ya fue hecha, a ver en historia "Ver Gauchadas en Perfil".
+Daily Meeting 09/07/2017: Corregimos un bug de la historia "Editar Perfil" con respecto al cambio de mail. Terminados los tres tipos de calificación de oferta. Falta inhabilitar la calificación una vez que ya fue hecha, a ver en historia "Ver Gauchadas en Perfil". 
+ 
+Daily Meeting 10/07/2017: Se analizó el modelo de datos actual y se discutió sobre un cambio a realizar en cuanto al planteo de categorías y compras. 
+
+Daily Meeting 13/07/2017: Completados detalles visuales de "Calificar Oferta". Finalizadas las historias "Ver Ofertas en Perfil" y "Filtrar Ofertas en Perfil". 
 
 
