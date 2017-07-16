@@ -37,5 +37,7 @@ Daily Meeting 09/07/2017: Corregimos un bug de la historia "Editar Perfil" con r
 Daily Meeting 10/07/2017: Se analizó el modelo de datos actual y se discutió sobre un cambio a realizar en cuanto al planteo de categorías y compras. 
 
 Daily Meeting 13/07/2017: Completados detalles visuales de "Calificar Oferta". Finalizadas las historias "Ver Ofertas en Perfil" y "Filtrar Ofertas en Perfil". 
+ 
+Daily Meeting 16/07/2017: Finalizadas historias "Ver Gauchadas en Perfil" y "Filtrar Gauchadas en Perfil". Cambiado el modelo de categoría. Investigamos más sobre entity framework para realizar las consultas.
 
 
