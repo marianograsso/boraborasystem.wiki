@@ -40,4 +40,7 @@ Daily Meeting 13/07/2017: Completados detalles visuales de "Calificar Oferta". F
  
 Daily Meeting 16/07/2017: Finalizadas historias "Ver Gauchadas en Perfil" y "Filtrar Gauchadas en Perfil". Cambiado el modelo de categoría. Investigamos más sobre entity framework para realizar las consultas.
 
+Daily Meeting 23/07/2017: Avanzamos sobre lo faltante de imágenes en historias rechazadas anteriormente y preparamos las vistas para las historias de Categorías.
+ 
+Daily Meeting 24/07/2017: Completado subir imágenes a gauchadas y perfil de usuario. Iniciamos a desarrollar el ABM de Categoría. El alta está completa pero faltan validaciones de Nombre y Puntaje Requerido.
 
