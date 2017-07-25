@@ -42,5 +42,5 @@ Daily Meeting 16/07/2017: Finalizadas historias "Ver Gauchadas en Perfil" y "Fil
 
 Daily Meeting 23/07/2017: Avanzamos sobre lo faltante de imágenes en historias rechazadas anteriormente y preparamos las vistas para las historias de Categorías.
  
-Daily Meeting 24/07/2017: Completado subir imágenes a gauchadas y perfil de usuario. Iniciamos a desarrollar el ABM de Categoría. El alta está completa pero faltan validaciones de Nombre y Puntaje Requerido.
+Daily Meeting 24/07/2017: Completado subir imágenes a gauchadas y perfil de usuario. Iniciamos a desarrollar el ABM de Categoría. El alta de categoría está completo y editar también. Falta validar requerimiento de campos.
 
