@@ -46,7 +46,9 @@ Daily Meeting 24/07/2017: Completado subir imágenes a gauchadas y perfil de usu
  
 Daily Meeting 30/07/2017: Finalizado ABM de categoría y validación de campos. Iniciadas las historias de ver compras y ver ranking. Preparamos las vistas para cuando realicemos la consulta al servidor.
  
-Daily Meeting 31/07/2017: Investigamos más sobre las operaciones de consulta SQL del framework ya que no logramos expresarlo correctamente en la vista. 
+Daily Meeting 31/07/2017: Investigamos más sobre las operaciones de consulta SQL del framework ya que no logramos expresarlo correctamente en la vista.  
+ 
+Daily Meeting 03/08/2017: Terminadas las historias de ver ranking y ver compras mensuales.
  
 ## DEMO 3:
 
