@@ -42,5 +42,15 @@ Daily Meeting 16/07/2017: Finalizadas historias "Ver Gauchadas en Perfil" y "Fil
 
 Daily Meeting 23/07/2017: Avanzamos sobre lo faltante de imágenes en historias rechazadas anteriormente y preparamos las vistas para las historias de Categorías.
  
-Daily Meeting 24/07/2017: Completado subir imágenes a gauchadas y perfil de usuario. Iniciamos a desarrollar el ABM de Categoría. El alta de categoría está completo y editar también. Falta validar requerimiento de campos.
+Daily Meeting 24/07/2017: Completado subir imágenes a gauchadas y perfil de usuario. Iniciamos a desarrollar el ABM de Categoría. El alta de categoría está completo y editar también. Falta validar requerimiento de campos. 
+ 
+Daily Meeting 30/07/2017: Finalizado ABM de categoría y validación de campos. Iniciadas las historias de ver compras y ver ranking. Preparamos las vistas para cuando realicemos la consulta al servidor.
+ 
+Daily Meeting 31/07/2017: Investigamos más sobre las operaciones de consulta SQL del framework ya que no logramos expresarlo correctamente en la vista. 
+ 
+## DEMO 3:
+
+Scrum Master: Grasso Mariano
+
+Funcionalidades a mostrar: se llevarán a cabo demostraciones sobre la subida de imágenes de historias anteriores, ver y filtrar gauchadas y ofertas desde el perfil de usuario, manejo de las categorías y la información que es accesible sólo para los administradores.
 
